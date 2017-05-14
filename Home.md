@@ -9,6 +9,8 @@ This simple project for studying JSF and RESTFUL web service
 
 [Google - Gson](https://github.com/google/gson)
 
+[How to send HTTP request GET/POST in Java](http://www.mkyong.com/java/how-to-send-http-request-getpost-in-java/)
+
 ## API Document for REST
 
 /airline/listtFlight: help to get the information of all flights
