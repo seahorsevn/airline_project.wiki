@@ -1,5 +1,5 @@
 # Welcome to the airline_project wiki!
-This project for studying JSF and RESTFUL web service
+This simple project for studying JSF and RESTFUL web service
 
 **IDE:** Netbean
 
